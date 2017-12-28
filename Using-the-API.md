@@ -6,7 +6,7 @@ All the triples are sent to data base  using XML Schema (XSD) formats. In this f
 
 You should ensure that this is the separator used in your operating system. As a suggestion, enter the following command line at the beginning of your main code:
 
-``_Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers_``
+``Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers``
 
 In the following sections there are some examples.
 
