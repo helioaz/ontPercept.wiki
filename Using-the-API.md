@@ -1,4 +1,6 @@
 
+***
+
 # Using the API
 
 The process of insertion of events occurs in two steps: in the first the construction of the object associated to the event is performed and in the second the insertion of the event in the triple store. 
