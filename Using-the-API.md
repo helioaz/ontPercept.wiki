@@ -1,14 +1,18 @@
 
 # Using the API
 
-The process of insertion of events occurs in two steps: in the first the construction of the object associated to the event is performed and in the second the insertion of the event
-in the triple store. In the following sections there are some examples.
+The process of insertion of events occurs in two steps: in the first the construction of the object associated to the event is performed and in the second the insertion of the event in the triple store. 
+All the triples are sent to data base  using XML Schema (XSD) formats. In this format the decimal number separator is a point character (.).
+You should ensure that this is the separator used in your operating system. As a suggestion, enter the following command line at the beginning of your main code:
+``Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers``
+
+In the following sections there are some examples.
 
 
 
 ## Example of Vision object perception insertion
 
-            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("en-GB");
+            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");
             CartesianPos cPos = new CartesianPos(0.35, 0.36, 0.37);     // creates a CartesianPos object with (x,y,z) = (0.35, 0.36, 0.37)
             RGBValue rgb = new RGBValue(0.45, 0.46, 0.47);              // creates a  RGBValue value with (red, green, blue) = (0.45, 0.46, 0.47)
             Thing thing = new Thing(
@@ -41,7 +45,7 @@ in the triple store. In the following sections there are some examples.
 
 ## Example of Human object perception insertion
 
-
+        Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
         CartesianPos cPos = new CartesianPos(0.25, 0.326, 0.27);        // creates a CartesianPos object with (x,y,z) = (0.25, 0.326, 0.27))
         RGBValue rgb = new RGBValue(0.25, 0.326, 0.27));             // creates a  RGBValue value with (red, green, blue) = (0.25, 0.326, 0.27))
         Human human = new Human(
@@ -74,7 +78,7 @@ in the triple store. In the following sections there are some examples.
 
 ## Example of Hearing  with  an object generating the event
 
-
+        Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers                
         RobotHear rh1 = new RobotHear(
                 DateTime.Now,                           // the event occurs now
                 1111222233,                             // object  identifier
@@ -98,7 +102,7 @@ in the triple store. In the following sections there are some examples.
 
 ## Example of Hearing  just with a location position
 
-
+        Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
         CartesianPos cPos = new CartesianPos(0.15, 0.16, 0.17);     // creates a CartesianPos object with (x,y,z) = (0.15, 0.16, 0.17))
         RobotHear rh2 = new RobotHear(
             DateTime.Now,                           // the event occurs now
