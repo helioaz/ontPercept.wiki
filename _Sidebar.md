@@ -12,8 +12,10 @@
 
 2.2 Example of Human object perception insertion
 
-2.3 Example of Hearing  with  an object generating the event
+2.3 Example of Robot object perception insertion
 
-2.3 Example of Hearing  just with a location position
+2.4 Example of Hearing  with  an object generating the event
+
+2.5 Example of Hearing  just with a location position
 
 
