@@ -75,7 +75,33 @@ In the following sections there are some examples.
                 throw;                                  // Re-throw the error. It is likely to interrupt the simulator
             }
 
+## Example of Robot object perception insertion
 
+            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
+            CartesianPos cPos = new CartesianPos(0.25, 0.326, 0.27);        // creates a CartesianPos object with (x,y,z) = (0.25, 0.326, 0.27))
+            RGBValue rgb = new RGBValue(0.25, 0.326, 0.27);             // creates a  RGBValue value with (red, green, blue) = (0.25, 0.326, 0.27))
+            Robot robot = new Robot(
+                987654321,                             // object  identifier
+                "disprosio",                           // internal object tag, 
+                rgb,                                   // color in RGBValue 
+                cPos,                                  // CartesianPos
+                PhysicalState.noneState,               // object Phisical State
+                Material.organicMaterial,              // object Material type
+                "http://dbpedia.org/page/Robot");      // URI associated with the robot 
+
+
+            RobotVision rVision = new RobotVision(DateTime.Now, robot);         // creates a RobotVision object  seen at this very moment
+
+            try                                         // Try to access a resource.
+            {
+                rVision.insert();                       // using dotNetRDF library inserts the information in the triple store
+            }
+
+            catch (Exception e)
+            {
+                Console.WriteLine(e);                   // change for your: LogError(e);     // Call a custom error logging procedure.
+                throw;                                  // Re-throw the error. It is likely to interrupt the simulator
+            }
 
 ## Example of Hearing  with  an object generating the event
 
