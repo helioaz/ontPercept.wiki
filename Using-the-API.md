@@ -3,8 +3,10 @@
 
 The process of insertion of events occurs in two steps: in the first the construction of the object associated to the event is performed and in the second the insertion of the event in the triple store. 
 All the triples are sent to data base  using XML Schema (XSD) formats. In this format the decimal number separator is a point character (.).
+
 You should ensure that this is the separator used in your operating system. As a suggestion, enter the following command line at the beginning of your main code:
-``Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers``
+
+``_Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers_``
 
 In the following sections there are some examples.
 
