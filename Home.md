@@ -34,6 +34,7 @@ Basically, the following XML Schema (XSD) formats are defined:
                          "A" : taste event identifier        Example: L9876543213 
                          "T" : touch event identifier        Example: L9876543214 
                          "H" : hear event identifier         Example: L9876543215 
+                    Note: An object is the superclass of: Human and Robot concepts, so they also starts with "O" letter.
  
  
      xsd:string  - Represents a character string that may contain any Unicode character allowed by XML.
