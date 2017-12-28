@@ -16,7 +16,7 @@ transit, however, in this implementation version, these strategies will not be c
 
 
 
-#  XML Data format
+###   XML Data format
 
 Basically, the following XML Schema (XSD) formats are defined:
 
@@ -50,130 +50,9 @@ Basically, the following XML Schema (XSD) formats are defined:
                              Switch: light switch                -> https://www.wikidata.org/wiki/Q962420
                              Device:tap                          -> https://www.wikidata.org/wiki/Q656656                            
                              
-                     
-
-# Using the API
-
-The process of insertion of events occurs in two steps: in the first the construction of the object associated to the event is performed and in the second the insertion of the event
-in the triple store. In the following sections there are some examples.
-
-
-
-## Example of Vision object perception insertion
-
-            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("en-GB");
-            CartesianPos cPos = new CartesianPos(0.35, 0.36, 0.37);     // creates a CartesianPos object with (x,y,z) = (0.35, 0.36, 0.37)
-            RGBValue rgb = new RGBValue(0.45, 0.46, 0.47);              // creates a  RGBValue value with (red, green, blue) = (0.45, 0.46, 0.47)
-            Thing thing = new Thing(
-                123456789,                                              // object  identifier
-                "salmon",                                               // internal object tag, 
-                rgb,                                                    // color in RGBValue 
-                cPos,                                                   // CartesianPos
-                PhysicalState.noneState,                                // object Phisical State
-                Material.organicMaterial,                               // object Material type
-                "http://dbpedia.org/resource/Salmon");                  // URI associated with the object
-
-            RobotVision rVision = new RobotVision(DateTime.Now, thing);         // creates a RobotVision object  seen at this very moment
-
-            try
-            {                                           // Try to access a resource.
-                rVision.insert();                       // using dotNetRDF library inserts the information in the triple store
-            }
-
-
-            catch (Exception e)
-            {
-
-                Console.WriteLine(e);                   // change for your: LogError(e);     // Call a custom error logging procedure.
-                throw;                                  // Re-throw the error. Probaly will borken the simulator
-            }
-
-
-
-
-
-## Example of Human object perception insertion
-
-
-        CartesianPos cPos = new CartesianPos(0.25, 0.326, 0.27);        // creates a CartesianPos object with (x,y,z) = (0.25, 0.326, 0.27))
-        RGBValue rgb = new RGBValue(0.25, 0.326, 0.27));             // creates a  RGBValue value with (red, green, blue) = (0.25, 0.326, 0.27))
-        Human human = new Human(
-            987654321,                              // object  identifier
-            "mariana",                              // internal object tag, 
-            rgb,                                    // color in RGBValue 
-            cPos,                                   // CartesianPos
-            PhisicalState::noneState,               // object Phisical State
-            Material::organicMaterial,              // object Material type
-            "http:http://dbpedia.org/page/Human"    // URI associated with the human 
-
-            EmotionalState::happinessEmotion);      // human emotional state
-
-        RobotVision rVision = new RobotVision(DateTime.Now, human);			// creates a RobotVision object  seen at this very moment
-
-        try											// Try to access a resource.
-        {
-            rvision.insert();						// using dotNetRDF library inserts the information in the triple store
-        }
-    
-        catch (Exception e)
-        {
-
-
-            LogError(e);							// Call a custom error logging procedure.
-            throw;									// Re-throw the error. Probaly will borken the simulator
-        }
-
-
-
-## Example of Hearing  with  an object generating the event
-
-
-        RobotHear rh1 = new RobotHear(
-                DateTime.Now,                           // the event occurs now
-                1111222233,                             // object  identifier
-                HearingAttribute::musicSound,           // I heard a beautiful music
-                0.5,                                    // the volume is in the middle
-                "What A Wonderful World");				// sound detail
-
-        try											// Try to access a resource.
-        {
-            rh1.insert();						// using dotNetRDF library inserts the information in the triple store
-        }
-    
-        catch (Exception e)
-        {
-            LogError(e);							// Call a custom error logging procedure.
-            throw;									// Re-throw the error. Probaly will borken the simulator
-        }
-
-
-
-
-## Example of Hearing  just with a location position
-
-
-        CartesianPos cPos = new CartesianPos(0.15, 0.16, 0.17);     // creates a CartesianPos object with (x,y,z) = (0.15, 0.16, 0.17))
-        RobotHear rh2 = new RobotHear(
-            DateTime.Now,                           // the event occurs now
-            cPos,                                   // source position
-            HearingAttribute::musicSound,           // I heard a beautiful music
-            0.8,                                    // the volume is in the middle
-            "Don't worry be Happy");				// sound detail
-
-        try											// Try to access a resource.
-        {
-            rh2.insert();						// using dotNetRDF library inserts the information in the triple store
-        }
-    
-        catch (Exception e)
-        {
-            LogError(e);							// Call a custom error logging procedure.
-            throw;									// Re-throw the error. Probaly will borken the simulator
-        }
-
-
-
 ## Software versions
+
+The following table presents de framework used for the development:
 
 |Software							|Version	|URL																	|
 |-----------------------------------|-----------|-----------------------------------------------------------------------|
@@ -181,4 +60,4 @@ in the triple store. In the following sections there are some examples.
 |Visual Studio                      | 15.4.4    | https://www.visualstudio.com											|
 |Fuseki								|  3.4.0	| https://jena.apache.org/download/index.cgi							|
 |Java Developmnent Kit				|  1.8.0_152| http://www.oracle.com/technetwork/pt/java/javase/downloads/index.html	| 
-
+                 
