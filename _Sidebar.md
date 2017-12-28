@@ -4,7 +4,7 @@
 
 1.2 Softare Versions
 
-[2. Using the API](https://github.com/helioaz/ontSense/wiki/_Sidebar/_edit)
+[2. Using the API](https://github.com/helioaz/ontSense/wiki/Using-the-API)
 
 2.1 Example of Vision object perception insertion
 
