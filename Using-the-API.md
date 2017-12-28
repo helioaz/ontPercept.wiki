@@ -40,7 +40,7 @@ In the following sections there are some examples.
             {
 
                 Console.WriteLine(e);                   // change for your: LogError(e);     // Call a custom error logging procedure.
-                throw;                                  // Re-throw the error. Probaly will borken the simulator
+                throw;                                  // Re-throw the error. It is likely to interrupt the simulator
             }
 
 
@@ -75,7 +75,7 @@ In the following sections there are some examples.
 
 
             LogError(e);							// Call a custom error logging procedure.
-            throw;									// Re-throw the error. Probaly will borken the simulator
+            throw;									// Re-throw the error. It is likely to interrupt the simulator
         }
 
 
@@ -98,7 +98,7 @@ In the following sections there are some examples.
         catch (Exception e)
         {
             LogError(e);							// Call a custom error logging procedure.
-            throw;									// Re-throw the error. Probaly will borken the simulator
+            throw;									// Re-throw the error. It is likely to interrupt the simulator
         }
 
 
