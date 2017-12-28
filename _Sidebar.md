@@ -4,6 +4,8 @@
 
 1.2 Softare Versions
 
+1.3 Exceptions
+
 [2. Using the API](https://github.com/helioaz/ontSense/wiki/Using-the-API)
 
 2.1 Example of Vision object perception insertion
