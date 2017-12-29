@@ -46,7 +46,7 @@ Use the following command to execute:    *C:\Fuseki> .\fuseki-server.bat*
 ### Fuseki Configuration-  Any URL access:
 - To allow that any URL has access to the data store, edit the file: *C:\Fuseki\run\shiro.ini*
 				...
-				``[urls]
+				[urls]
 				## Control functions open to anyone
 					/$/status = anon
 					/$/ping = anon
@@ -54,15 +54,15 @@ Use the following command to execute:    *C:\Fuseki> .\fuseki-server.bat*
 					/$/** = localhost
 				...
 				Here we need to remove this restriction to allow ‘only localhost’ to allow ‘everyone’ as below,
-					/$/** = anon``
+					/$/** = anon
 
 ### Fuseki Configuration-  Loading the ontology:
-in this implementation all configuration and analysis over Fuseki was done using a browser accessing the URL: *localhost:3030*
+In this implementation all configuration and analysis over Fuseki was done using a browser accessing the URL: *localhost:3030*
 
-So in the page present in the browser, you must create a default graph in Fuseki and load the file ontsense.owl avaliable in: 
+So in this page´s  browser, you must create a default graph  and load the file ontsense.owl avaliable in: 
 https://github.com/helioaz/ontSense/blob/master/project/Ontology_Protege/ontsense.owl
 
-This step must be repeated every time you restart the system. After this step you will be able to operate over the triple store.
+This step must be repeated every time you restart the system. Only after this you will be able to operate over the triple store.
 
  					
 					
