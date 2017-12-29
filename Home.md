@@ -23,7 +23,7 @@ Considering the Figure *OntSense Components*, two elements are described by this
 
 [Using the OntSense C# API](https://github.com/helioaz/ontSense/wiki/Using-the-API-with-DotNetRdf): describes the access  for use in Windows enviromnent using the C# language. This API uses DotNetRdf library to send information to triple store DB.
 
-[Using the OntSense Java API](https://github.com/helioaz/ontSense/wiki/Using the API with Jena): describes the access  for use in Linux enviromnent using the Java language. This API uses Jena library to receive information from triple store DB.
+[Using the OntSense Java API](https://github.com/helioaz/ontSense/wiki/Using-the-API-with-Jena): describes the access  for use in Linux enviromnent using the Java language. This API uses Jena library to receive information from triple store DB.
 
 ## Fuseki triple store
 
