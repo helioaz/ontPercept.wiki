@@ -163,8 +163,27 @@ The DotNetRdf defines a number of custom exception classes that are used to comm
 
 
 
+## Example of Smell  with  an object generating the event
+
+            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
+            CartesianPos cPos = new CartesianPos(0.90, 0.91, 0.92);     // creates a CartesianPos object with (x,y,z) = (0.90, 0.91, 0.92)
+
+            RobotSmell rs1 = new RobotSmell(
+                DateTime.Now,                           // the event occurs now
+                9998887776,                             // object  identifier
+                OlfactoryAttribute.woodySmell);           // it is a forest odor
 
 
+            try                                         // Try to access a resource.
+            {
+                rs1.insert();                       // using dotNetRDF library inserts the information in the triple store
+            }
+
+            catch (Exception e)
+            {
+                Console.WriteLine(e);                   // change for your: LogError(e);     // Call a custom error logging procedure.
+                throw;                                  // Re-throw the error. Probaly will borken the simulator
+            }
 
 
 
