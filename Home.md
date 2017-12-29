@@ -11,6 +11,8 @@ the triple store by an application associated with a cognitive architecture.
 
 After reading, all perception information will be removed from the triple store. The essence of this behavior is associated with the fact that the events of perception are transient due to the environment is always in constant transformation generating new events.
 
+![](ontSense/documentation/SWComponents.png)
+
 Of course, this view implies in the transit of many identical data  between the  robot  and the cognitive system. A number of strategies can be considered for redution of this transit, however, in this version these strategies will not be considered.
 
 
