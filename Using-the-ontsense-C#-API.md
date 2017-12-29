@@ -211,8 +211,28 @@ The DotNetRdf defines a number of custom exception classes that are used to comm
             }
 
 
+## Example of Taste  with  an object generating the event
+            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
 
+            RobotTaste rt = new RobotTaste(
+                DateTime.Now,                           // the event occurs now
+                9998887776,                             // object  identifier
+                0.12,                                   // bitter level 
+                0.13,                                   // salt level 
+                0.14,                                   // sour level 
+                0.89,                                   // sweet level 
+                0.70);                                  // umani level 
 
+            try                                         // Try to access a resource.
+            {
+                rt.insert();                       // using dotNetRDF library inserts the information in the triple store
+            }
+
+            catch (Exception e)
+            {
+                Console.WriteLine(e);                   // change for your: LogError(e);     // Call a custom error logging procedure.
+                throw;                                  // Re-throw the error. Probaly will borken the simulator
+            }
 
 
 
