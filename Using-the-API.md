@@ -111,49 +111,49 @@ As an example, if you are using Microsoft Visual Studio  you should indicate tha
 ## Example of Hearing  with  an object generating the event
 
         Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers                
-        RobotHear rh1 = new RobotHear(
+            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers                
+            RobotHear rh1 = new RobotHear(
+                    DateTime.Now,                           // the event occurs now
+                    1111222233,                             // object  identifier
+                    HearingAttribute.musicSound,           // I heard a beautiful music
+                    0.5,                                    // the volume is in the middle
+                    "What A Wonderful World");              // sound detail
+
+            try                                         // Try to access a resource.
+            {
+                rh1.insert();                       // using dotNetRDF library inserts the information in the triple store
+            }
+
+            catch (Exception e)
+            {
+                Console.WriteLine(e);                   // change for your: LogError(e);     // Call a custom error logging procedure.
+                throw;                                  // Re-throw the error. It is likely to interrupt the simulator
+            }
+
+
+
+
+## Example of Hearing  only with a location position
+
+            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
+            CartesianPos cPos = new CartesianPos(0.50, 0.51, 0.52);     // creates a CartesianPos object with (x,y,z) = (0.15, 0.16, 0.17))
+            RobotHear rh2 = new RobotHear(
                 DateTime.Now,                           // the event occurs now
-                1111222233,                             // object  identifier
-                HearingAttribute::musicSound,           // I heard a beautiful music
-                0.5,                                    // the volume is in the middle
-                "What A Wonderful World");				// sound detail
+                cPos,                                   // source position
+                HearingAttribute.musicSound,           // I heard a beautiful music
+                0.8,                                    // the volume is in the middle
+                "Don't worry be Happy");                // sound detail
 
-        try											// Try to access a resource.
-        {
-            rh1.insert();						// using dotNetRDF library inserts the information in the triple store
-        }
-    
-        catch (Exception e)
-        {
-            LogError(e);							// Call a custom error logging procedure.
-            throw;									// Re-throw the error. It is likely to interrupt the simulator
-        }
+            try                                         // Try to access a resource.
+            {
+                rh2.insert();                       // using dotNetRDF library inserts the information in the triple store
+            }
 
-
-
-
-## Example of Hearing  just with a location position
-
-        Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
-        CartesianPos cPos = new CartesianPos(0.15, 0.16, 0.17);     // creates a CartesianPos object with (x,y,z) = (0.15, 0.16, 0.17))
-        RobotHear rh2 = new RobotHear(
-            DateTime.Now,                           // the event occurs now
-            cPos,                                   // source position
-            HearingAttribute::musicSound,           // I heard a beautiful music
-            0.8,                                    // the volume is in the middle
-            "Don't worry be Happy");				// sound detail
-
-        try											// Try to access a resource.
-        {
-            rh2.insert();						// using dotNetRDF library inserts the information in the triple store
-        }
-    
-        catch (Exception e)
-        {
-            LogError(e);							// Call a custom error logging procedure.
-            throw;									// Re-throw the error. Probaly will borken the simulator
-        }
-
+            catch (Exception e)
+            {
+                Console.WriteLine(e);                   // change for your: LogError(e);     // Call a custom error logging procedure.
+                throw;                                  // Re-throw the error. It is likely to interrupt the simulator
+            }
 
 
 
