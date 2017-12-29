@@ -2,10 +2,10 @@
 
 
 
-[2. Using the API](https://github.com/helioaz/ontSense/wiki/Using-the-API)
+[2. Using the OntSense C# API](https://github.com/helioaz/ontSense/wiki/Using-the-API-with-DotNetRdf)
 
 
-[3. Using the API](https://github.com/helioaz/ontSense/wiki/Using-the-API)
+[3. Using the OntSense Java API](hhttps://github.com/helioaz/ontSense/wiki/Using-the-API-with-Jena)
 
 
 
