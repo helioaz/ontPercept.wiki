@@ -18,8 +18,7 @@ After reading, all perception information will be removed from the triple store.
 Of course, this view implies in the transit of many identical data  between the  robot  and the cognitive system. A number of strategies can be considered for redution of this transit, however, in this version these strategies will not be considered.
 
 Considering the Figure *OntSense Components*, two elements are described by this document:
-OntSense C# API
-OntSense Java API
+
 
 
 [Using the OntSense C# API](https://github.com/helioaz/ontSense/wiki/Using the API with DotNetRdf): describes the access  for use in Windows enviromnent using the C# language. This API uses DotNetRdf library to send information to triple store DB.
