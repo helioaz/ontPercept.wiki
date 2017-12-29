@@ -154,5 +154,7 @@ The following table presents de framework used for the development:
             
 
 
-NEXT PAGE: [Using the OntSense C# API](https://github.com/helioaz/ontSense/wiki/Using-the-API-with-DotNetRdf)
+**NEXT PAGE:** [Using the OntSense C# API](https://github.com/helioaz/ontSense/wiki/Using-the-API-with-DotNetRdf)
+
+
 
