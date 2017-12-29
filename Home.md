@@ -97,8 +97,9 @@ This step must be repeated every time you restart the system. Only after this yo
 
    
 		 
-		 OBS:This action did NOT capture duplicity in the Data property identified as Function (for example, in the objectId property  of the Ontsense). Note that the Pellet reasoner accuses this problem. In contact with Fuseki's blog, I received the following response: "With the Jena API there is a separate validate() call on InfModel (and thus on OnModel) which will return the list of validation error reports. I do not think there's any way to invoke that from Fuseki. If the built in rule reasoners would detect your specific issue I'm not sure but probably. However, in general if you want to complete DL level validation you need to use the DL reasoner such as Pellet which is not included in Jena. "
-         An additional comment: "Reasoners for OWL (or RDFS) are meant to create new inferred triples, not constrain graphs."
+OBS: This action did NOT capture duplicity in the Data property identified as Function (for example, in the objectId property  of the Ontsense). Note that the Pellet reasoner accuses this problem. In contact with Fuseki's blog, I received the following response: *"With the Jena API there is a separate validate() call on InfModel (and thus on OnModel) which will return the list of validation error reports. I do not think there's any way to invoke that from Fuseki. If the built in rule reasoners would detect your specific issue I'm not sure but probably. However, in general if you want to complete DL level validation you need to use the DL reasoner such as Pellet which is not included in Jena."*
+
+An additional comment: *"Reasoners for OWL (or RDFS) are meant to create new inferred triples, not constrain graphs."*
 
 
 
