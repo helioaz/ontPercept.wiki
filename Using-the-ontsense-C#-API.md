@@ -235,6 +235,33 @@ The DotNetRdf defines a number of custom exception classes that are used to comm
             }
 
 
+## Example of Touch  with  an object generating the event
+            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
+            CartesianPos cPos = new CartesianPos(0.90, 0.91, 0.92);     // creates a CartesianPos object with (x,y,z) = (0.90, 0.91, 0.92)
+
+
+            RobotTouch rTouch1 = new RobotTouch(
+                DateTime.Now,                           // the event occurs now
+                9876543211,                             //  object definition
+                0.67,                                   // hardness level 
+                0.68,                                   // moisture level 
+                0.69,                                   // pressure level 
+                0.70,                                   // roughness level 
+                25.5);                                  // temperature level 
+
+
+            try                                         // Try to access a resource.
+            {
+                rTouch1.insert();                       // using dotNetRDF library inserts the information in the triple store
+            }
+
+            catch (Exception e)
+            {
+                Console.WriteLine(e);                   // change for your: LogError(e);     // Call a custom error logging procedure.
+                throw;                                  // Re-throw the error. Probaly will borken the simulator
+            }
+
+
 
 
 ## Example of Touch  only with a location position
