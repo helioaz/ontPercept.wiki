@@ -12,12 +12,22 @@ the triple store by an application associated with a cognitive architecture.
 After reading, all perception information will be removed from the triple store. The essence of this behavior is associated with the fact that the events of perception are transient due to the environment is always in constant transformation generating new events.
 
 ![OntSense Components](https://github.com/helioaz/ontSense/blob/master/documentation/SWComponents.png)
-**Figure:OntSense Components **
+
+**Figure:OntSense Components**
 
 Of course, this view implies in the transit of many identical data  between the  robot  and the cognitive system. A number of strategies can be considered for redution of this transit, however, in this version these strategies will not be considered.
 
+Considering the Figure *OntSense Components*, two elements are described by this document:
+OntSense C# API
+OntSense Java API
 
-[2. Using the API](https://github.com/helioaz/ontSense/wiki/Using-the-API)
+
+[Using the OntSense C# API](https://github.com/helioaz/ontSense/wiki/Using-the-API): describes the access  for use in Windows enviromnent using the C# language. This API uses DotNetRdf library to send information from triple store DB.
+
+[Using the OntSense Java API](https://github.com/helioaz/ontSense/wiki/Using-the-API): describes the access  for use in Linux enviromnent using the Java language. This API uses Jena library to receive information from triple store DB.
+
+###  Fuseki triple store
+
 
 ###   XML Data format
 
