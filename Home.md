@@ -45,16 +45,16 @@ Use the following command to execute:    *C:\Fuseki> .\fuseki-server.bat*
 
 ### Fuseki Configuration-  Any URL access:
 - To allow that any URL has access to the data store, edit the file: *C:\Fuseki\run\shiro.ini*
-				...
-				[urls]
-				## Control functions open to anyone
-					/$/status = anon
-					/$/ping = anon
-				## and the rest are restricted to localhost.
-					/$/** = localhost
-				...
-				Here we need to remove this restriction to allow ‘only localhost’ to allow ‘everyone’ as below,
-					/$/** = anon
+
+		[urls]
+		## Control functions open to anyone
+			/$/status = anon
+			/$/ping = anon
+		## and the rest are restricted to localhost.
+			/$/** = localhost
+		...
+		Here we need to remove this restriction to allow ‘only localhost’ to allow ‘everyone’ as below,
+			/$/** = anon
 
 ### Fuseki Configuration-  Loading the ontology:
 In this implementation all configuration and analysis over Fuseki was done using a browser accessing the URL: *localhost:3030*
@@ -69,8 +69,12 @@ This step must be repeated every time you restart the system. Only after this yo
 					
 
 ### Fuseki Configuration-  Starting the resoning:
+
 - To activate the reasoning, edit the ontology configuration file:  *C:\Fuseki\run\configuration\ontsense.ttl*
+
+
   You must add the following lines:
+
 		:service1  a                          fuseki:Service ;
 				fuseki:dataset                :dataset ;
 				fuseki:name                   "ontsense" ;
@@ -91,12 +95,9 @@ This step must be repeated every time you restart the system. Only after this yo
 			<http://jena.hpl.hp.com/2003/OWLFBRuleReasoner>]; 
 		.
 
-OBS:   Esta ação NÃO capturou duplicidade em Data property identificada como Function (exemplo, no Ontsense a propriedade objectId). Note que o reasoner Pellet acusa esse problema. Em contato com o blog do Fuseki, recebi a seguinte resposta: "
- 		"With the Jena API there's a separate validate() call on InfModel (and thus on OntModel) which will return a list of validation error reports.
-		 I don't think there's any way to invoke that from Fuseki.  Whether the builtin rule reasoners would detect your specific issue I'm not sure but probably. However, in general if you want complete DL level validation you need to use a DL reasoner such as Pellet which is not included in Jena."
-		 Additional comment: "Reasoners for OWL (or RDFS) are meant to create new inferred triples, not constrain graphs."
+   
 		 
-		 This action did NOT capture duplicity in the Data property identified as Function (for example, in the objectId property  of the Ontsense). Note that the Pellet reasoner accuses this problem. In contact with Fuseki's blog, I received the following response: "With the Jena API there is a separate validate() call on InfModel (and thus on OnModel) which will return the list of validation error reports. I do not think there's any way to invoke that from Fuseki. If the built in rule reasoners would detect your specific issue I'm not sure but probably. However, in general if you want to complete DL level validation you need to use the DL reasoner such as Pellet which is not included in Jena. "
+		 OBS:This action did NOT capture duplicity in the Data property identified as Function (for example, in the objectId property  of the Ontsense). Note that the Pellet reasoner accuses this problem. In contact with Fuseki's blog, I received the following response: "With the Jena API there is a separate validate() call on InfModel (and thus on OnModel) which will return the list of validation error reports. I do not think there's any way to invoke that from Fuseki. If the built in rule reasoners would detect your specific issue I'm not sure but probably. However, in general if you want to complete DL level validation you need to use the DL reasoner such as Pellet which is not included in Jena. "
          An additional comment: "Reasoners for OWL (or RDFS) are meant to create new inferred triples, not constrain graphs."
 
 
