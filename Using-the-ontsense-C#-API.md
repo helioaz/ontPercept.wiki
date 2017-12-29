@@ -142,7 +142,7 @@ The DotNetRdf defines a number of custom exception classes that are used to comm
 ## Example of Hearing  only with a location position
 
             Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
-            CartesianPos cPos = new CartesianPos(0.50, 0.51, 0.52);     // creates a CartesianPos object with (x,y,z) = (0.15, 0.16, 0.17))
+            CartesianPos cPos = new CartesianPos(0.50, 0.51, 0.52);     // creates a CartesianPos object with (x,y,z) = (0.50, 0.51, 0.52)
             RobotHear rh2 = new RobotHear(
                 DateTime.Now,                           // the event occurs now
                 cPos,                                   // source position
@@ -160,6 +160,40 @@ The DotNetRdf defines a number of custom exception classes that are used to comm
                 Console.WriteLine(e);                   // change for your: LogError(e);     // Call a custom error logging procedure.
                 throw;                                  // Re-throw the error. It is likely to interrupt the simulator
             }
+
+
+
+
+
+
+
+
+
+## Example of Smell  only with a location position
+
+            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
+            CartesianPos cPos = new CartesianPos(0.75, 0.76, 0.77);     // creates a CartesianPos object with (x,y,z) = (0.75, 0.76, 0.77))
+
+            RobotSmell rs2 = new RobotSmell(
+                DateTime.Now,                           // the event occurs now
+                cPos,                                   // source position
+                OlfactoryAttribute.decayedSmell);           // it is a putrid odor
+
+
+            try                                         // Try to access a resource.
+            {
+                rs2.insert();                       // using dotNetRDF library inserts the information in the triple store
+            }
+
+            catch (Exception e)
+            {
+                Console.WriteLine(e);                   // change for your: LogError(e);     // Call a custom error logging procedure.
+                throw;                                  // Re-throw the error. Probaly will borken the simulator
+            }
+
+
+
+
 
 
 
