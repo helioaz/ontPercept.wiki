@@ -15,7 +15,7 @@ After reading, all perception information will be removed from the triple store.
 
 Of course, this view implies in the transit of many identical data  between the  robot  and the cognitive system. A number of strategies can be considered for redution of this transit, however, in this version these strategies will not be considered.
 
-
+[2. Using the API](https://github.com/helioaz/ontSense/wiki/Using-the-API)
 
 ###   XML Data format
 
