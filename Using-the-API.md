@@ -12,7 +12,12 @@ You should ensure that this is the separator used in your operating system. As a
 
 In the following sections there are some examples.
 
+## DotNetRDF library
 
+The OntSenseCSharpAPI API uses the DotNetRDF library (http://www.dotnetrdf.org) to access the triple store.
+The procedure for installing this library is available at:
+https://github.com/dotnetrdf/dotnetrdf/wiki/UserGuide-Getting-Started
+As an example, if you are using Microsoft Visual Studio  you should indicate that you are using the library through the NUGet package manager. This indication is made in each new project by accessing the textual menu "Project-> Package NuGet .."
 
 ## Example of Vision object perception insertion
 
