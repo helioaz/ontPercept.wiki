@@ -1,7 +1,7 @@
 
 ***
 
-# Using the API
+# Using the ontsense C# API
 
 The process of insertion of events occurs in two steps: in the first the construction of the object associated to the event is performed and in the second the insertion of the event in the triple store. 
 All the triples are sent to data base  using XML Schema (XSD) formats. In this format the decimal number separator is a point character (.).
@@ -163,3 +163,4 @@ The DotNetRdf defines a number of custom exception classes that are used to comm
 
 
 
+**NEXT PAGE:** [Using the OntSense Java API](https://github.com/helioaz/ontSense/wiki/Using-the-API-with-Jena)
