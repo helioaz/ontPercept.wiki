@@ -111,8 +111,8 @@ Basically, the following XML Schema (XSD) formats are defined:
 
      xsd:dateTime - Instant of time(Gregorian calendar) Format:[-] CCYY-MM-DDThh:mm:ss[Z | (+| -)hh:mm]
      xsd:double  - A signed (64 bits) floating-point number as defined by the IEEE (Institute of Electrical and Electronic Engineers)
-     xsd:long	- A signed 64-bit integer. Integers between -9223372036854775808 and 9223372036854775807.
-		      Note: 0000000000 has a special meaning for the API, so its not used as a identifier. 
+     xsd:long	 - A signed 64-bit integer. Integers between -9223372036854775808 and 9223372036854775807.
+		   Note: 0000000000 has a special meaning for the API, so its not used as a identifier. 
                    Note: only 32bits are used by the Unity tool. So, in this implementation we will consider 10 digits.
                    Note: When used as OntSense identifier the first caracter defines the kind of identifier:
                          "O" : defines an object.            Example: O0000000789
