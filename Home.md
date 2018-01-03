@@ -107,7 +107,7 @@ An additional comment:
 
 ###   XML Data format
 
-Basically, the following XML Schema (XSD) formats are defined:
+Basically, the following XML Schema (XSD) formats are used:
 
      xsd:dateTime - Instant of time(Gregorian calendar) Format:[-] CCYY-MM-DDThh:mm:ss[Z | (+| -)hh:mm]
      xsd:double  - A signed (64 bits) floating-point number as defined by the IEEE (Institute of Electrical and Electronic Engineers)
