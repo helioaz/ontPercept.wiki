@@ -152,7 +152,7 @@ We believe that the better way to learn something is using examples. So, in the 
                 DateTime.Now,                           // the event occurs now
                 cPos,                                   // source position
                 HearingAttribute.musicSound,           // I heard a beautiful music
-                0.8,                                    // the volume is in the middle
+                0.8,                                    // the volume is a little high
                 "Don't worry be Happy");                // sound detail
 
             try                                         // Try to access a resource.
