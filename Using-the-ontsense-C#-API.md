@@ -4,12 +4,7 @@
 # Using the ontsense C# API
 
 The process of insertion of events occurs in two steps: in the first the construction of the object associated to the event is performed and in the second the insertion of the event in the triple store. 
-All the triples are sent to data base  using XML Schema (XSD) formats. In this format the decimal number separator is a point character (.).
-
-You should ensure that this is the separator used in your operating system. As a suggestion, enter the following command line at the beginning of your main code:
-
-``Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers``
-
+All the triples are sent to data base  using XML Schema (XSD) formats. 
 
 
 ## DotNetRDF library
@@ -28,11 +23,16 @@ The DotNetRdf defines a number of custom exception classes that are used to comm
 We are using the same concepts used by DotNetRdf to model concorrency. The DotNetRdf is thread safe besides implementation of transactions:  "_This thread-safety is MRSW (Multiple Reader Single Writer) so you can have either many queries running at one time or a single update running"_ . See [UserGuide Adavanced SPQRQL Operations](https://github.com/dotnetrdf/dotnetrdf/wiki/UserGuide-Advanced-SPARQL-Operations)
 
 
-We believe that the better way to learn something is using examples. So, in the next sections we have a lot of examples...
+We believe that the better way to learn something is using examples. So, in the next sections we have a lot of examples. In this examples the ONT_SENSE_URL is a string const that defines the URL of the data store. In general it will be define as:
+
+``private static readonly string ONT_SENSE_URL = "http://localhost:3030/ontsense";	// URL address of the triple store``
 
 ## Example of Vision object perception insertion
 
-            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");
+            // Start access to Sparql End Point : just one time at main method is enough
+            SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
+            instance.init (ONT_SENSE_URL);
+
             CartesianPos cPos = new CartesianPos(0.35, 0.36, 0.37);     // creates a CartesianPos object with (x,y,z) = (0.35, 0.36, 0.37)
             RGBValue rgb = new RGBValue(0.45, 0.46, 0.47);              // creates a  RGBValue value with (red, green, blue) = (0.45, 0.46, 0.47)
             Thing thing = new Thing(
@@ -65,7 +65,10 @@ We believe that the better way to learn something is using examples. So, in the 
 
 ## Example of Human object perception insertion
 
-            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
+            // Start access to Sparql End Point : just one time at main method is enough
+            SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
+            instance.init (ONT_SENSE_URL);
+
             CartesianPos cPos = new CartesianPos(0.25, 0.326, 0.27);        // creates a CartesianPos object with (x,y,z) = (0.25, 0.326, 0.27))
             RGBValue rgb = new RGBValue(0.25, 0.326, 0.27);             // creates a  RGBValue value with (red, green, blue) = (0.25, 0.326, 0.27))
             Human human = new Human(
@@ -93,7 +96,10 @@ We believe that the better way to learn something is using examples. So, in the 
 
 ## Example of Robot object perception insertion
 
-            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
+            // Start access to Sparql End Point : just one time at main method is enough
+            SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
+            instance.init (ONT_SENSE_URL);
+
             CartesianPos cPos = new CartesianPos(0.25, 0.326, 0.27);        // creates a CartesianPos object with (x,y,z) = (0.25, 0.326, 0.27))
             RGBValue rgb = new RGBValue(0.25, 0.326, 0.27);             // creates a  RGBValue value with (red, green, blue) = (0.25, 0.326, 0.27))
             Robot robot = new Robot(
@@ -121,8 +127,10 @@ We believe that the better way to learn something is using examples. So, in the 
 
 ## Example of Hearing  with  an object generating the event
 
-        Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers                
-            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers                
+            // Start access to Sparql End Point : just one time at main method is enough
+            SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
+            instance.init (ONT_SENSE_URL);
+                
             RobotHear rh1 = new RobotHear(
                     DateTime.Now,                           // the event occurs now
                     1111222233,                             // object  identifier
@@ -146,7 +154,10 @@ We believe that the better way to learn something is using examples. So, in the 
 
 ## Example of Hearing  only with a location position
 
-            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
+            // Start access to Sparql End Point : just one time at main method is enough
+            SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
+            instance.init (ONT_SENSE_URL);
+
             CartesianPos cPos = new CartesianPos(0.50, 0.51, 0.52);     // creates a CartesianPos object with (x,y,z) = (0.50, 0.51, 0.52)
             RobotHear rh2 = new RobotHear(
                 DateTime.Now,                           // the event occurs now
@@ -170,8 +181,9 @@ We believe that the better way to learn something is using examples. So, in the 
 
 ## Example of Smell  with  an object generating the event
 
-            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
-
+            // Start access to Sparql End Point : just one time at main method is enough
+            SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
+            instance.init (ONT_SENSE_URL);
 
             RobotSmell rs1 = new RobotSmell(
                 DateTime.Now,                           // the event occurs now
@@ -195,7 +207,10 @@ We believe that the better way to learn something is using examples. So, in the 
 
 ## Example of Smell  only with a location position
 
-            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
+            // Start access to Sparql End Point : just one time at main method is enough
+            SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
+            instance.init (ONT_SENSE_URL);
+
             CartesianPos cPos = new CartesianPos(0.75, 0.76, 0.77);     // creates a CartesianPos object with (x,y,z) = (0.75, 0.76, 0.77))
 
             RobotSmell rs2 = new RobotSmell(
@@ -217,7 +232,10 @@ We believe that the better way to learn something is using examples. So, in the 
 
 
 ## Example of Taste  with  an object generating the event
-            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
+            
+            // Start access to Sparql End Point : just one time at main method is enough
+            SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
+            instance.init (ONT_SENSE_URL);
 
             RobotTaste rt = new RobotTaste(
                 DateTime.Now,                           // the event occurs now
@@ -241,7 +259,11 @@ We believe that the better way to learn something is using examples. So, in the 
 
 
 ## Example of Touch  with  an object generating the event
-            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
+
+            // Start access to Sparql End Point : just one time at main method is enough
+            SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
+            instance.init (ONT_SENSE_URL);
+
             CartesianPos cPos = new CartesianPos(0.90, 0.91, 0.92);     // creates a CartesianPos object with (x,y,z) = (0.90, 0.91, 0.92)
 
 
@@ -270,7 +292,11 @@ We believe that the better way to learn something is using examples. So, in the 
 
 
 ## Example of Touch  only with a location position
-            Thread.CurrentThread.CurrentCulture = CultureInfo.CreateSpecificCulture("");   // to ensure point as separator in decimal numbers
+
+            // Start access to Sparql End Point : just one time at main method is enough
+            SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
+            instance.init (ONT_SENSE_URL);
+
             CartesianPos cPos = new CartesianPos(0.90, 0.91, 0.92);     // creates a CartesianPos object with (x,y,z) = (0.90, 0.91, 0.92)
 
 
