@@ -27,7 +27,7 @@ We believe that the better way to learn something is using examples. So, in the 
 
 ``private static readonly string ONT_SENSE_URL = "http://localhost:3030/ontsense";	// URL address of the triple store``
 
-## Example of Vision object perception insertion
+## Example of Object perception insertion
 
             // Start access to Sparql End Point : just one time at main method is enough
             SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
@@ -37,7 +37,8 @@ We believe that the better way to learn something is using examples. So, in the 
             RGBValue rgb = new RGBValue(0.45, 0.46, 0.47);              // creates a  RGBValue value with (red, green, blue) = (0.45, 0.46, 0.47)
             Thing thing = new Thing(
                 123456789,                                              // object  identifier
-                "salmon",                                               // internal object tag, 
+                "",                                                     // object name 
+                "Salmon_Pack",                                          // internal object tag, 
                 rgb,                                                    // color in RGBValue 
                 cPos,                                                   // CartesianPos
                 PhysicalState.noneState,                                // object Phisical State
@@ -73,7 +74,8 @@ We believe that the better way to learn something is using examples. So, in the 
             RGBValue rgb = new RGBValue(0.25, 0.326, 0.27);             // creates a  RGBValue value with (red, green, blue) = (0.25, 0.326, 0.27))
             Human human = new Human(
                 987654321,                              // object  identifier
-                "mariana",                              // internal object tag, 
+                "mariana",                              // object name 
+                "Human",                              // internal object tag, 
                 rgb,                                    // color in RGBValue 
                 cPos,                                   // CartesianPos
                 PhysicalState.noneState,               // object Phisical State
@@ -104,7 +106,8 @@ We believe that the better way to learn something is using examples. So, in the 
             RGBValue rgb = new RGBValue(0.25, 0.326, 0.27);             // creates a  RGBValue value with (red, green, blue) = (0.25, 0.326, 0.27))
             Robot robot = new Robot(
                 987654321,                             // object  identifier
-                "disprosio",                           // internal object tag, 
+                "Kyle",                                // object name 
+                "Robot",                               // internal object tag, 
                 rgb,                                   // color in RGBValue 
                 cPos,                                  // CartesianPos
                 PhysicalState.noneState,               // object Phisical State
