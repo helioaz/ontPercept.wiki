@@ -31,7 +31,7 @@ We believe that the better way to learn something is using examples. So, in the 
 
             // Start access to Sparql End Point : just one time at main method is enough
             SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
-            instance.init (ONT_SENSE_URL);
+            instanceSparql.init (ONT_SENSE_URL);
 
             CartesianPos cPos = new CartesianPos(0.35, 0.36, 0.37);     // creates a CartesianPos object with (x,y,z) = (0.35, 0.36, 0.37)
             RGBValue rgb = new RGBValue(0.45, 0.46, 0.47);              // creates a  RGBValue value with (red, green, blue) = (0.45, 0.46, 0.47)
@@ -68,7 +68,7 @@ We believe that the better way to learn something is using examples. So, in the 
 
             // Start access to Sparql End Point : just one time at main method is enough
             SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
-            instance.init (ONT_SENSE_URL);
+            instanceSparql.init (ONT_SENSE_URL);
 
             CartesianPos cPos = new CartesianPos(0.25, 0.326, 0.27);        // creates a CartesianPos object with (x,y,z) = (0.25, 0.326, 0.27))
             RGBValue rgb = new RGBValue(0.25, 0.326, 0.27);             // creates a  RGBValue value with (red, green, blue) = (0.25, 0.326, 0.27))
@@ -100,7 +100,7 @@ We believe that the better way to learn something is using examples. So, in the 
 
             // Start access to Sparql End Point : just one time at main method is enough
             SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
-            instance.init (ONT_SENSE_URL);
+            instanceSparql.init (ONT_SENSE_URL);
 
             CartesianPos cPos = new CartesianPos(0.25, 0.326, 0.27);        // creates a CartesianPos object with (x,y,z) = (0.25, 0.326, 0.27))
             RGBValue rgb = new RGBValue(0.25, 0.326, 0.27);             // creates a  RGBValue value with (red, green, blue) = (0.25, 0.326, 0.27))
