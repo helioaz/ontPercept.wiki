@@ -105,7 +105,7 @@ We believe that the better way to learn something is using examples. So, in the 
             CartesianPos cPos = new CartesianPos(0.25, 0.326, 0.27);        // creates a CartesianPos object with (x,y,z) = (0.25, 0.326, 0.27))
             RGBValue rgb = new RGBValue(0.25, 0.326, 0.27);             // creates a  RGBValue value with (red, green, blue) = (0.25, 0.326, 0.27))
             Robot robot = new Robot(
-                987654321,                             // object  identifier
+                987654322,                             // object  identifier
                 "Kyle",                                // object name 
                 "Robot",                               // internal object tag, 
                 rgb,                                   // color in RGBValue 
