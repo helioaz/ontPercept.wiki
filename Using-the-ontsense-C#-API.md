@@ -64,7 +64,7 @@ We believe that the better way to learn something is using examples. So, in the 
 
 
 
-## Example of Human object perception insertion
+## Example of Human perception insertion
 
             // Start access to Sparql End Point : just one time at main method is enough
             SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
@@ -96,7 +96,7 @@ We believe that the better way to learn something is using examples. So, in the 
                 throw;                                  // Re-throw the error. It is likely to interrupt the simulator
             }
 
-## Example of Robot object perception insertion
+## Example of Robot perception insertion
 
             // Start access to Sparql End Point : just one time at main method is enough
             SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
