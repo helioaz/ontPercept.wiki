@@ -3,6 +3,10 @@
 
 # Using the ontsense C# API
 
+The ontSenseCSharp API was developed in C# language for the Windows10 platform using Visual Studio as a support tool.   Its goal is to provide a simple and secure interface for triple store access that supports the ontSense ontology.
+
+Version 0.1 implements only  update operations in the triple store making possible the insertion of environment perception events  captured by the sensors present in the robot. Query operations in the database are being developed and should be released in future releases.
+
 The process of insertion of events occurs in two steps: in the first the construction of the object associated to the event is performed and in the second the insertion of the event in the triple store. 
 All the triples are sent to data base  using XML Schema (XSD) formats. 
 
