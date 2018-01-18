@@ -128,8 +128,8 @@ public class Tutorial01 {
 	    	//
 	    	// define the sparql endpoint  used to access the triple store and load OWL file with ontSense ontology
 	    	//
-            	instanceSparql = SparqlEndPoint.getInstance();   		// gets the instance for the  singleton object  
-										// just one time at main method is enough
+	    	instanceSparql = SparqlEndPoint.getInstance();   // gets the instance for the  singleton object  
+								 // just one time at main method is enough
 	    	instanceSparql.init ("../../Projeto/Protege/ontsense.owl", ONT_SENSE_URL );
 
 	    	//
