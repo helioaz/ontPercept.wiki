@@ -271,9 +271,6 @@ We believe that the better way to learn something is using examples. So, in the 
             SparqlEndPoint instanceSparql = SparqlEndPoint.getInstance();       // gets the instance for the  singleton object
             instance.init (ONT_SENSE_URL);
 
-            CartesianPos cPos = new CartesianPos(0.90, 0.91, 0.92);     // creates a CartesianPos object with (x,y,z) = (0.90, 0.91, 0.92)
-
-
             RobotTouch rTouch1 = new RobotTouch(
                 DateTime.Now,                           // the event occurs now
                 9876543211,                             //  object definition
