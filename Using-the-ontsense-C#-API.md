@@ -47,7 +47,7 @@ We believe that the better way to learn something is using examples. So, in the 
                 cPos,                                                   // CartesianPos
                 PhysicalState.noneState,                                // object Phisical State
                 Material.organicMaterial,                               // object Material type
-                "http://dbpedia.org/resource/Salmon");                  // URI associated with the object
+                "https://www.wikidata.org/wiki/Q7405484");             // URI associated with the object
 
             RobotVision rVision = new RobotVision(DateTime.Now, thing);         // creates a RobotVision object  seen at this very moment
 
@@ -77,15 +77,15 @@ We believe that the better way to learn something is using examples. So, in the 
             CartesianPos cPos = new CartesianPos(0.25, 0.326, 0.27);        // creates a CartesianPos object with (x,y,z) = (0.25, 0.326, 0.27))
             RGBValue rgb = new RGBValue(0.25, 0.326, 0.27);             // creates a  RGBValue value with (red, green, blue) = (0.25, 0.326, 0.27))
             Human human = new Human(
-                987654321,                              // object  identifier
-                "mariana",                              // object name 
-                "Human",                              // internal object tag, 
-                rgb,                                    // color in RGBValue 
-                cPos,                                   // CartesianPos
-                PhysicalState.noneState,               // object Phisical State
-                Material.organicMaterial,              // object Material type
-                "http:http://dbpedia.org/page/Human",   // URI associated with the human 
-                EmotionalState.happinessEmotion);      // human emotional state
+                987654321,                                  // object  identifier
+                "mariana",                                  // object name 
+                "Human",                                    // internal object tag, 
+                rgb,                                        // color in RGBValue 
+                cPos,                                       // CartesianPos
+                PhysicalState.noneState,                    // object Phisical State
+                Material.organicMaterial,                   // object Material type
+                "https://www.wikidata.org/wiki/Q3238275",   // URI associated with the human 
+                EmotionalState.happinessEmotion);           // human emotional state
 
             RobotVision rVision = new RobotVision(DateTime.Now, human);         // creates a RobotVision object  seen at this very moment
 
@@ -109,14 +109,14 @@ We believe that the better way to learn something is using examples. So, in the 
             CartesianPos cPos = new CartesianPos(0.25, 0.326, 0.27);        // creates a CartesianPos object with (x,y,z) = (0.25, 0.326, 0.27))
             RGBValue rgb = new RGBValue(0.25, 0.326, 0.27);             // creates a  RGBValue value with (red, green, blue) = (0.25, 0.326, 0.27))
             Robot robot = new Robot(
-                987654322,                             // object  identifier
-                "Kyle",                                // object name 
-                "Robot",                               // internal object tag, 
-                rgb,                                   // color in RGBValue 
-                cPos,                                  // CartesianPos
-                PhysicalState.noneState,               // object Phisical State
-                Material.organicMaterial,              // object Material type
-                "http://dbpedia.org/page/Robot");      // URI associated with the robot 
+                987654322,                                // object  identifier
+                "Kyle",                                   // object name 
+                "Robot",                                  // internal object tag, 
+                rgb,                                      // color in RGBValue 
+                cPos,                                     // CartesianPos
+                PhysicalState.noneState,                  // object Phisical State
+                Material.organicMaterial,                 // object Material type
+                "https://www.wikidata.org/wiki/Q11012");  // URI associated with the robot 
 
 
             RobotVision rVision = new RobotVision(DateTime.Now, robot);         // creates a RobotVision object  seen at this very moment
