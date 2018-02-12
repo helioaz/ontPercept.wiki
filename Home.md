@@ -37,8 +37,8 @@ After the  Java JDK installation , we can evolve with the Fuseki environment:
 site:  https://jena.apache.org/download/index.cgi    
 file:  apache-jena-fuseki-3.4.0.zip (MD5, PGP)    
 Use the following command to execute:    *C:\Fuseki> .\fuseki-server.bat*
+_Note: Fuseki 3.5.0 was not used due a bug problem  (SyntaxError: Unexpected token <in JSON at position 0). Next versions must resolve this problem but until that, we are using the old one._
 
-**Note: Fuseki 3.5.0 was not used due a bug problem  (SyntaxError: Unexpected token <in JSON at position 0). Next versions must resolve this problem but until that, we are using the old one.**
 
 ### Fuseki Configuration-  Any URL access:
 - To allow that any URL has access to the data store, edit the file: *C:\Fuseki\run\shiro.ini*
