@@ -85,32 +85,50 @@ See [Concurrent access to Models](https://jena.apache.org/documentation/notes/co
 
 We believe that the better way to learn something is using examples. So, in the next sections we have some examples...
 
+
 ## Example of Quering the data store
 The Tutorial01 program presented below performs the reading of all perception information and displays the result of this reading directly in a terminal window.
 
 
+public class Tutorial01 {
 ///
-/// This file is part of OntCog project ( https://github.com/helioaz/ontSense )
-/// 
-/// OntCog is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by
-/// the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
-/// 
-/// OntCog is distributed in the hope that it will be useful,  but WITHOUT ANY WARRANTY; without even the implied warranty of
-/// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.See the GNU General Public License for more details.
-/// 
-/// 
-/// You should have received a copy of the GNU General Public License  along with Foobar. 
-/// If not, see<http://www.gnu.org/licenses/>.
-/// 
-///
+/// This file is part of OntCog project ( https://github.com/helioaz/ontSense )  
+`///   `
 
+`/// OntCog is free software: you can redistribute it and/or modify it under the terms of the GNU General Public `License as published by   `
 
-import java.lang.String;
-import java.lang.Object; 			// for the getClass method
-import java.util.Map;
-import java.util.Scanner;
+`/// the Free Software Foundation, either version 3 of the License, or (at your option) any later version.   `
 
-import br.usp.ontSenseJavaAPI.*;
+`///    `
+
+`/// OntCog is distributed in the hope that it will be useful,  but WITHOUT ANY WARRANTY; without even the `implied warranty of   `
+
+`/// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.See the GNU General Public License for more details.   `
+
+`///    `
+
+`///   `
+
+`/// You should have received a copy of the GNU General Public License  along with Foobar.   `
+
+`/// If not, see<http://www.gnu.org/licenses/>.  `
+
+`///   `
+
+`///  `
+`  `
+`  `
+`import java.lang.String;  `
+
+`import java.lang.Object; 			// for the getClass method  `
+
+`import java.util.Map;  `
+
+`import java.util.Scanner;  `
+
+`  `
+`import br.usp.ontSenseJavaAPI.*;  `
+
 
 public class Tutorial01 {
 
