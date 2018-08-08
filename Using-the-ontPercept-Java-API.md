@@ -3,12 +3,12 @@
 
 ***
 
-# Using the ontsense Java API
-The ontSenseJava API was developed in Java language for the Linux platform using Java Development Kit (JDK) as a support tool. Its goal is to provide a simple and secure interface for triple store access that supports the ontSense ontology.
+# Using the ontPercept Java API
+The ontPerceptJava API was developed in Java language for the Linux platform using Java Development Kit (JDK) as a support tool. Its goal is to provide a simple and secure interface for triple store access that supports the ontPercept ontology.
 
 Version 0.1 implements only query operations in the triple store making possible to retrieve information  of environment perception events captured by the sensors present in the robot. Update operations in the database are being developed and should be released in future releases of this API.
 
-Some assumptions regarding the use of the ontSenseJava API:
+Some assumptions regarding the use of the ontPerceptJava API:
 * The data are produced by the robot's perception of the environment continuously. This perception information is entered directly into the triple store. 
 * Cognitive architecture continually requests information from perception. All data associated with a sense is organized in a Map structure with element identification as a key.
 * No information is overlooked, even if the information is identical to that in an earlier collection.
@@ -71,7 +71,7 @@ The code piece below shows the maps that are made available by the API interface
 
 ## Jena library
 
-The OntSenseJavaAPI API uses the Jena library (https://jena.apache.org/) to manage the triple store.
+The OntPerceptJavaAPI API uses the Jena library (https://jena.apache.org/) to manage the triple store.
 The procedure for installing this library is available at:
 [Apache Jena Release](https://jena.apache.org/download/index.cgi)
 
@@ -92,9 +92,9 @@ We believe that the better way to learn something is using examples. So, in the 
 	
 	public class Tutorial01 {
 	//
-	// This file is part of OntCog project ( https://github.com/helioaz/ontSense )  
+	// This file is part of OntCog project ( https://github.com/helioaz/ontPercept )  
 	//  	
-	// OntSense is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by	
+	// OntPercept is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by	
 	// the Free Software Foundation, either version 3 of the License, or (at your option) any later version.   
 	//    
 	// OntCog is distributed in the hope that it will be useful,  but WITHOUT ANY WARRANTY; without even the `implied warranty of 
@@ -110,10 +110,10 @@ We believe that the better way to learn something is using examples. So, in the 
 	import java.lang.Object; 			// for the getClass method	
 	import java.util.Map; 	
 	import java.util.Scanner;		
-	import br.usp.ontSenseJavaAPI.*;  	
+	import br.usp.ontPerceptJavaAPI.*;  	
 	
 	public class Tutorial01 {
-        private static final String ONT_SENSE_URL = "http://localhost:3030/ontsense";	// URL address of the triple store
+        private static final String ONT_PERCEPT_URL = "http://localhost:3030/ontPercept";	// URL address of the triple store
 	private static  SparqlEndPoint instanceSparql;					// mantain the instance of Sparql end point access	
 
 
@@ -122,11 +122,11 @@ We believe that the better way to learn something is using examples. So, in the 
 	    Scanner sc = new Scanner(System.in);
 	    try {		
 	    	//
-	    	// define the sparql endpoint  used to access the triple store and load OWL file with ontSense ontology
+	    	// define the sparql endpoint  used to access the triple store and load OWL file with ontPercept ontology
 	    	//
 	    	instanceSparql = SparqlEndPoint.getInstance();   // gets the instance for the  singleton object  
 								 // just one time at main method is enough
-	    	instanceSparql.init ("../../Projeto/Protege/ontsense.owl", ONT_SENSE_URL );
+	    	instanceSparql.init ("../../Projeto/Protege/ontPercept.owl", ONT_PERCEPT_URL );
 
 	    	//
 	    	// gets all perception information
