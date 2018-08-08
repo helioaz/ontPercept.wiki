@@ -1,9 +1,9 @@
 
 ***
 
-# Using the ontsense C# API
+# Using the ontPercept C# API
 
-The ontSenseCSharp API was developed in C# language for the Windows10 platform using Visual Studio as a support tool.   Its goal is to provide a simple and secure interface for triple store access that supports the ontSense ontology.
+The ontPerceptCSharp API was developed in C# language for the Windows10 platform using Visual Studio as a support tool.   Its goal is to provide a simple and secure interface for triple store access that supports the ontPercept ontology.
 
 Version 0.1 implements only  update operations in the triple store making possible the insertion of environment perception events  captured by the sensors present in the robot. Query operations in the database are being developed and should be released in future releases.
 
@@ -13,7 +13,7 @@ All the triples are sent to data base  using XML Schema (XSD) formats.
 
 ## DotNetRDF library
 
-The OntSenseCSharpAPI API uses the DotNetRDF library (http://www.dotnetrdf.org) to access the triple store.
+The OntPerceptCSharpAPI API uses the DotNetRDF library (http://www.dotnetrdf.org) to access the triple store.
 The procedure for installing this library is available at:
 https://github.com/dotnetrdf/dotnetrdf/wiki/UserGuide-Getting-Started
 
@@ -29,7 +29,7 @@ We are using the same concepts used by DotNetRdf to model concorrency. The DotNe
 
 We believe that the better way to learn something is using examples. So, in the next sections we have a lot of examples. In this examples the ONT_SENSE_URL is a string const that defines the URL of the data store. In general it will be define as:
 
-``private static readonly string ONT_SENSE_URL = "http://localhost:3030/ontsense";	// URL address of the triple store``
+``private static readonly string ONT_SENSE_URL = "http://localhost:3030/ontPercept";	// URL address of the triple store``
 
 ## Example of Object perception insertion
 
@@ -330,4 +330,4 @@ We believe that the better way to learn something is using examples. So, in the 
 
 
 
-**NEXT PAGE:** [Using the OntSense Java API](https://github.com/helioaz/ontSense/wiki/Using-the-ontsense-Java-API)
+**NEXT PAGE:** [Using the OntPercept Java API](https://github.com/helioaz/ontPercept/wiki/Using-the-ontPercept-Java-API)
